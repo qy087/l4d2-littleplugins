@@ -19,3 +19,5 @@ Make/adapt/fix some plugins
     * 允许电锯攻击过程中拾取武器，物品等 (Allow Chainsaw Pickup While Attacking.)
 * <b>[clientprefs_manager](/clientprefs_manager)</b>
     * 铲掉那些插件删了、Cookie 还赖在库里的"赛博遗留物"，不用整个数据库重开 (Clean up cookies left behind by deleted plugins, without nuking the whole database.)
+* <b>[l4d2_map_surface_props](/l4d2_map_surface_props) </b>
+    * <b>仅 Linux 专服 / Linux only</b>（Windows 服不需要装 / not needed on Windows）：修复地面材质丢失，坦克恢复扔木桩、冰面恢复打滑 (Linux only: rebuild map surface props so the tank throws wooden rocks again and ice is slippery again.)

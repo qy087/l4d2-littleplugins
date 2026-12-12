@@ -1,0 +1,146 @@
+//2
+"Games"
+{
+	"left4dead2"
+	{
+		"Addresses"
+		{
+			"g_BSPData"
+			{
+				"library"		"engine"
+				"linux"
+				{
+					"signature"		"g_BSPData"
+				}
+			}
+			"physprops"
+			{
+				"library"		"engine"
+				"linux"
+				{
+					"signature"		"physprops"
+				}
+			}
+			"g_pDispCollTrees"
+			{
+				"library"		"engine"
+				"linux"
+				{
+					"signature"		"g_pDispCollTrees"
+				}
+			}
+			"g_DispCollTreeCount"
+			{
+				"library"		"engine"
+				"linux"
+				{
+					"signature"		"g_DispCollTreeCount"
+				}
+			}
+		}
+
+		"Signatures"
+		{
+			"g_BSPData"
+			{
+				"library"		"engine"
+				"linux"			"@g_BSPData"
+			}
+			"physprops"
+			{
+				"library"		"engine"
+				"linux"			"@physprops"
+			}
+			"g_pDispCollTrees"
+			{
+				"library"		"engine"
+				"linux"			"@g_pDispCollTrees"
+			}
+			"g_DispCollTreeCount"
+			{
+				"library"		"engine"
+				"linux"			"@g_DispCollTreeCount"
+			}
+		}
+
+		"Offsets"
+		{
+			"CCollisionBSPData::numtextures"
+			{
+				"linux"	"580"
+			}
+			"CCollisionBSPData::map_surfaces"
+			{
+				"linux"	"588"
+			}
+			"CSurface_t::surfaceProps"
+			{
+				"linux"	"4"
+			}
+			"CSurface_t::size"
+			{
+				"linux"	"8"
+			}
+			"CDispCollTree::surfaceProps"
+			{
+				"linux"	"108"
+			}
+			"CDispCollTree::size"
+			{
+				"linux"	"244"
+			}
+			"IPhysicsSurfaceProps::GetSurfaceIndex"
+			{
+				"linux"	"4"
+			}
+			"BSP::lump_count"
+			{
+				"linux"	"64"
+			}
+			"BSP::lump_entry_size"
+			{
+				"linux"	"16"
+			}
+			"BSP::lump_entry_size_alt"
+			{
+				"linux"	"16"
+			}
+			"BSP::lump_entry_size_old"
+			{
+				"linux"	"8"
+			}
+			"BSP::lump_texinfo"
+			{
+				"linux"	"6"
+			}
+			"BSP::lump_faces"
+			{
+				"linux"	"7"
+			}
+			"BSP::lump_faces_hdr"
+			{
+				"linux"	"58"
+			}
+			"BSP::face_size"
+			{
+				"linux"	"56"
+			}
+			"BSP::face_offset_texinfo"
+			{
+				"linux"	"10"
+			}
+			"BSP::face_offset_dispinfo"
+			{
+				"linux"	"12"
+			}
+			"BSP::texinfo_size"
+			{
+				"linux"	"72"
+			}
+			"BSP::texinfo_offset_texdata"
+			{
+				"linux"	"68"
+			}
+		}
+	}
+}
