@@ -55,7 +55,7 @@ This plugin fixes that. Once installed, **you can pick up items even while the c
 
 ## 已知问题 / Known Issues
 
-- 无。
+- None
 
 ---
 

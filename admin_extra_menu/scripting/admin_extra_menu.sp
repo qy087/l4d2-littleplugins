@@ -258,7 +258,7 @@ public Plugin myinfo =
 {
     name = "L4D2 Admin Extra Menu",
     author = "Hitomi",
-    description = "管理员菜单拓展",
+    description = "管理员扩展菜单(仅支持中文)：把生成武器/物品、导演控制、传送、特感等常用操作整合进 sm_admin",
     version = "1.2",
     url = "https://github.com/cy115/"
 };

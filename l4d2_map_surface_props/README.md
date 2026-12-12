@@ -19,10 +19,10 @@ Linux 专服上有个老问题：地图加载时读不到材质信息，导致**
 
 这个插件在每张图开始时，按 BSP 文件和 VMT 把每个表面本该有的材质重新算出来写回去：
 
-- **地形面（displacement）**：草地、泥地、山坡 —— 修好后坦克会正常扔木桩；
-- **普通地面（brush surface）**：冰面、水泥、木地板等 —— 摩擦力、脚步声恢复正常。
+- **地形面(displacement)**：草地、泥地、山坡 —— 修好后坦克会正常扔木桩；
+- **普通地面(brush surface)**：冰面、水泥、木地板等 —— 摩擦力恢复正常。
 
-两项可以分开开关（见下面的 CVar），默认全开。
+两项可以分开开关(见下面的 CVar)，默认全开。
 
 **English**  
 On Linux dedicated servers the engine often fails to read material info while loading a map, so **every ground surface falls back to the default material**. The most visible symptom: the tank **only throws the concrete rock on terrain like grass or mud, and never the wooden one**; the same cause also makes ice stop being slippery.
@@ -30,7 +30,7 @@ On Linux dedicated servers the engine often fails to read material info while lo
 This plugin rebuilds the surface props of every surface at map start, using the BSP file and the VMTs:
 
 - **Displacements** (grass / mud / slopes) — the tank throws wooden rocks again;
-- **Brush surfaces** (ice, concrete, wooden floors) — friction and footstep sounds are correct again.
+- **Brush surfaces** (ice, concrete, wooden floors) — friction is correct again.
 
 Both parts can be toggled independently (see CVars below); both are enabled by default.
 
@@ -38,7 +38,7 @@ Both parts can be toggled independently (see CVars below); both are enabled by d
 
 ## 与 [l4d_fix_linux_surface](https://github.com/Target5150/MoYu_Server_Stupid_Plugins/blob/master/The%20Last%20Stand/l4d_fix_linux_surface/scripting/l4d_fix_linux_surface.sp) 的关系 / Relation to it
 
-[l4d_fix_linux_surface](https://github.com/Target5150/MoYu_Server_Stupid_Plugins/blob/master/The%20Last%20Stand/l4d_fix_linux_surface/scripting/l4d_fix_linux_surface.sp) 修的是普通地面（冰面、摩擦力）；本插件在此基础上多修了地形面，也就是坦克不扔木桩的问题。
+[l4d_fix_linux_surface](https://github.com/Target5150/MoYu_Server_Stupid_Plugins/blob/master/The%20Last%20Stand/l4d_fix_linux_surface/scripting/l4d_fix_linux_surface.sp) 修的是普通地面(冰面、摩擦力)；本插件在此基础上多修了地形面，也就是坦克不扔木桩的问题。
 
 如果已经装了 [l4d_fix_linux_surface](https://github.com/Target5150/MoYu_Server_Stupid_Plugins/blob/master/The%20Last%20Stand/l4d_fix_linux_surface/scripting/l4d_fix_linux_surface.sp)，且只关心冰面、不打算修坦克丢木桩，那不用再装本插件；想专门修木桩，装本插件并把 `surfaceprops_fix` 设为 `2` 即可。两个插件可以同时存在。
 
@@ -65,7 +65,7 @@ If you already run [l4d_fix_linux_surface](https://github.com/Target5150/MoYu_Se
 ## 安装 / Installation
 
 1. 将编译好的 `.smx` 放入 `addons/sourcemod/plugins/`。  
-2. 随包带上本仓库的 `gamedata/l4d2_map_surface_props.txt`（默认不自动生成）。  
+2. 随包带上本仓库的 `gamedata/l4d2_map_surface_props.txt`(默认不自动生成)。  
    想让插件启动时自动写 gamedata：把源码里的 `#define GAMEDATA_AUTOGEN` 改成 `1` 重新编译。 / Autogen is off by default: ship the gamedata file. To generate it at startup, set `#define GAMEDATA_AUTOGEN` to `1` and recompile.  
 3. 换图后生效。 / Takes effect after a map change.
 
@@ -75,7 +75,7 @@ If you already run [l4d_fix_linux_surface](https://github.com/Target5150/MoYu_Se
 
 | CVar | 默认值 / Default | 说明 / Description |
 |---|---|---|
-| `surfaceprops_fix` | `3` | `0` = 关闭 / off；`1` = 修冰面不滑（普通地面）/ fix ice（brush surfaces）；`2` = 修坦克不丢木桩（地形面）/ fix wooden rocks（displacements）；`3` = 都修 / both |
+| `surfaceprops_fix` | `3` | `0` = 关闭 / off；`1` = 修冰面不滑(普通地面)/ fix ice(brush surfaces)；`2` = 修坦克不丢木桩(地形面)/ fix wooden rocks(displacements)；`3` = 都修 / both |
 
 数字相加选择：`1 + 2 = 3`。修改后立即生效，不用换图。
 
@@ -99,7 +99,7 @@ If you already run [l4d_fix_linux_surface](https://github.com/Target5150/MoYu_Se
 | 路径 / Path | 说明 / Description |
 |---|---|
 | `scripting/l4d2_map_surface_props.sp` | 源码 / Source |
-| `scripting/include/l4d2_map_surface_props_gamedata.sp` | 可选的 gamedata 自动生成代码（默认关闭）/ Optional gamedata autogen, off by default |
+| `scripting/include/l4d2_map_surface_props_gamedata.sp` | 可选的 gamedata 自动生成代码(默认关闭)/ Optional gamedata autogen, off by default |
 | `plugins/l4d2_map_surface_props.smx` | 编译产物 / Compiled plugin |
 | `gamedata/l4d2_map_surface_props.txt` | 签名与偏移 / Signatures and offsets |
 
